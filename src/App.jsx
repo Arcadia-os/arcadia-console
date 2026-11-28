@@ -1,0 +1,2 @@
+import {ToastProvider} from './toast.jsx';import Nav from './components/Nav.jsx';import Hero from './components/Hero.jsx';import Sandbox from './components/Sandbox.jsx';import {Arch,Guide} from './components/Info.jsx';
+export default function App(){return(<ToastProvider><Nav/><Hero/><Sandbox/><Arch/><Guide/><footer>Arcadia OS 1.0 &middot; Rust Ring-0 MicroVM Hypervisor &amp; Solana Settlement Layer</footer></ToastProvider>)}
